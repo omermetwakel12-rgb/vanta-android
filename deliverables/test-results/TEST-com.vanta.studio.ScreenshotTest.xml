@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.vanta.studio.ScreenshotTest" tests="11" skipped="0" failures="0" errors="0" timestamp="2026-12-03T12:47:25.330Z" hostname="runtime-zsxpfsbeiugckupv-644847cbdc-wkfq4" time="4.996">
+  <properties/>
+  <testcase name="collection" classname="com.vanta.studio.ScreenshotTest" time="0.873"/>
+  <testcase name="create" classname="com.vanta.studio.ScreenshotTest" time="0.405"/>
+  <testcase name="detail" classname="com.vanta.studio.ScreenshotTest" time="0.54"/>
+  <testcase name="explore" classname="com.vanta.studio.ScreenshotTest" time="0.485"/>
+  <testcase name="search" classname="com.vanta.studio.ScreenshotTest" time="0.24"/>
+  <testcase name="filterSheet" classname="com.vanta.studio.ScreenshotTest" time="0.223"/>
+  <testcase name="splash" classname="com.vanta.studio.ScreenshotTest" time="0.394"/>
+  <testcase name="viewer" classname="com.vanta.studio.ScreenshotTest" time="0.535"/>
+  <testcase name="arabicHome" classname="com.vanta.studio.ScreenshotTest" time="0.523"/>
+  <testcase name="profile" classname="com.vanta.studio.ScreenshotTest" time="0.28"/>
+  <testcase name="home" classname="com.vanta.studio.ScreenshotTest" time="0.489"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

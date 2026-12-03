@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.vanta.studio.FunctionalTest" tests="11" skipped="0" failures="0" errors="0" timestamp="2026-12-03T12:47:14.664Z" hostname="runtime-zsxpfsbeiugckupv-644847cbdc-wkfq4" time="10.656">
+  <properties/>
+  <testcase name="bottom_navigation_reaches_all_tabs" classname="com.vanta.studio.FunctionalTest" time="7.387"/>
+  <testcase name="collection_edit_and_delete" classname="com.vanta.studio.FunctionalTest" time="0.921"/>
+  <testcase name="collection_membership_toggle" classname="com.vanta.studio.FunctionalTest" time="0.089"/>
+  <testcase name="saved_items_survive_recreation_and_undo_restores" classname="com.vanta.studio.FunctionalTest" time="0.086"/>
+  <testcase name="atlas_search_is_bilingual" classname="com.vanta.studio.FunctionalTest" time="0.122"/>
+  <testcase name="filters_apply_and_reset" classname="com.vanta.studio.FunctionalTest" time="0.64"/>
+  <testcase name="create_collection_validates_and_persists" classname="com.vanta.studio.FunctionalTest" time="0.307"/>
+  <testcase name="navigation_home_to_detail_and_back" classname="com.vanta.studio.FunctionalTest" time="0.23"/>
+  <testcase name="save_and_unsave_from_detail" classname="com.vanta.studio.FunctionalTest" time="0.124"/>
+  <testcase name="search_finds_results_and_clears" classname="com.vanta.studio.FunctionalTest" time="0.272"/>
+  <testcase name="theme_and_language_persist" classname="com.vanta.studio.FunctionalTest" time="0.063"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
